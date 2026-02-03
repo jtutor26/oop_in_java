@@ -1,2 +1,3 @@
-Probably some kind of terminal based cook book thing, 
-like the first unit project.
+# Banking Terminal
+## How to use
+#### Create an Account
